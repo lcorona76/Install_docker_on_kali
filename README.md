@@ -1,4 +1,4 @@
-# Install_docker_on_kali
+# Instalar docker en kali
 
 Instalar Docker en Kali Linux es un proceso directo porque se encuentra disponible en los repositorios oficiales bajo el nombre de paquete docker.io. Es importante usar este nombre específico, ya que el paquete llamado simplemente "docker" en Kali se refiere a otra herramienta no relacionada con contenedores. 
 Kali Linux
